@@ -3,7 +3,7 @@
 ## 📌 Project Overview
 An interactive **HR Analytics Dashboard** built in **Microsoft Power BI** to monitor workforce demographics, employee retention, and key drivers of attrition across departments, job roles, salary slabs, and experience levels.
 
-![HR Analytics Dashboard](HR ANALYTICS DASHBOARD PICTURE.png)
+![HR Analytics Dashboard](HR%20ANALYTICS%20DASHBOARD%20PICTURE.png)
 
 ---
 
